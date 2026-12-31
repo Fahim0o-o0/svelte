@@ -1,5 +1,19 @@
 # svelte
 
+## 5.64.1
+
+### Patch Changes
+
+- fix: reset `bind:duration`, `bind:videoWidth` and `bind:videoHeight` when the media source is cleared ([#20188](https://github.com/sveltejs/svelte/pull/20188))
+
+- fix: handle ASCII case-insensitive `<input>` `type` attributes in bindings and SSR ([#20217](https://github.com/sveltejs/svelte/pull/20217))
+
+- perf: tree-shake merge request handling out of apps that don't use `getAbortSignal` ([#19457](https://github.com/sveltejs/svelte/pull/19457))
+
+- fix: preserve unused selector comment openings when removing functional global selectors ([#20200](https://github.com/sveltejs/svelte/pull/20200))
+
+- fix: account for conditional implicit roles in `a11y_no_redundant_roles` ([#18877](https://github.com/sveltejs/svelte/pull/18877))
+
 ## 5.64.0
 
 ### Minor Changes
