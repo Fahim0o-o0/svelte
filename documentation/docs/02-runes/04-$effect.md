@@ -72,7 +72,7 @@ An effect can return a _teardown function_ which will run immediately before the
 ```
 <!-- codeblock:end -->
 
-When the teardown function runs, the state change that _caused_ the effect to re-run is momentarily reverted, so that the value is consistent between the effect and the teardown. To see the latest value regardless, use `$state.eager`:
+When the teardown function runs, the state is momentarily reverted to what it was before the change, so that the value is consistent between the effect and the teardown. To see the latest value regardless, use `$state.eager`:
 
 <!-- codeblock:start {"title":"Reverted state changes in teardown functions"} -->
 ```svelte
